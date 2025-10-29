@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сообщество игроков — The Legend of Zelda</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+<header>
+  <div class="logo-container">
+    <img src="zeldaico.png" alt="Zelda Logo" class="logo-icon">
+    <h1>The Legend of Zelda</h1>
+  </div>
+
+  <nav class="nav-links" id="nav-links">
+    <a href="index.html">Главная</a>
+    <a href="characters.html">Персонажи</a>
+    <a href="world.html">Мир</a>
+    <a href="games.html">Игры</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="community.html">Сообщество</a>
+  </nav>
+
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+</header>
+
+
+<main class="community">
+  <h2>Поделись своим приключением</h2>
+  <p>Расскажи про свои похождения в замечательном мире хайрула :)</p>
+
+  <div class="community-container">
+    <form id="post-form">
+  <input type="text" id="username" placeholder="Ваш псевдоним">
+  <textarea id="message" placeholder="Поделитесь своим опытом..."></textarea>
+  <input type="file" id="media" accept="image/*">
+  <input type="url" id="video-link" placeholder="Ссылка на видео (например, YouTube)">
+  <button type="submit">Опубликовать</button>
+</form>
+
+<div id="posts"></div>
+
+  </div>
+</main>
+
+
+  <footer>
+    <p>2025 The Legend of Zelda Fan Site  made by Ksywo (its a college project)</p>
+  </footer>
+
+ <script src="script.js"></script>
+ <script src="scriptforcom.js"></script>
+</body>
+</html>
